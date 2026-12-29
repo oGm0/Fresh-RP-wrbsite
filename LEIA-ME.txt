@@ -1,0 +1,39 @@
+FRESH RP — SITE INSTITUCIONAL (VERSÃO 2)
+
+IDENTIDADE
+- Visual escuro verde-azulado, ciano/teal, grafites e detalhes luminosos.
+- Textos em português brasileiro (pt-BR).
+- Contexto de projeto/comunidade brasileira.
+- Documentos legais fazem referência à LGPD (Lei nº 13.709/2018).
+
+ARQUIVOS
+- index.html — página inicial
+- terms.html — Termos de Serviço
+- privacy.html — Política de Privacidade
+- style.css — visual responsivo
+- assets/logo.jpg — logo FRESH RP (se incluída)
+
+ANTES DE PUBLICAR
+1. Procure por [INSERIR ...], [NOME COMPLETO OU RAZÃO SOCIAL] e [E-MAIL OFICIAL].
+2. Substitua pelos dados verdadeiros do responsável e por um e-mail monitorado.
+3. Confira se a Política de Privacidade descreve exatamente os dados que a aplicação realmente coleta, armazena, compartilha e exclui.
+4. Os documentos são modelos iniciais; faça revisão jurídica antes de usá-los como documentos oficiais.
+5. Não envie URLs ao TikTok Developers até o site estar publicado e os documentos completos.
+
+PUBLICAR PELO GITHUB PAGES
+1. No GitHub, clique no + (canto superior direito) > New repository.
+2. Repository name: fresh-rp-site
+3. Selecione Public e clique em Create repository.
+4. Na página do repositório, clique em Add file > Upload files.
+5. Extraia este ZIP no computador.
+6. Arraste o CONTEÚDO da pasta extraída (index.html, terms.html, privacy.html, style.css e pasta assets) para a área de upload do GitHub. Não envie apenas o ZIP.
+7. Clique em Commit changes.
+8. Abra Settings > Pages.
+9. Em Build and deployment, escolha Deploy from a branch; Branch: main; Folder: /(root); clique Save.
+10. Aguarde a publicação. O endereço será parecido com:
+    https://SEU-USUARIO.github.io/fresh-rp-site/
+11. Teste:
+    /terms.html
+    /privacy.html
+
+Se já existir um repositório com esse nome, não crie outro sem verificar; envie os arquivos para o repositório existente, substituindo a versão anterior conscientemente.
